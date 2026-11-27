@@ -4,6 +4,12 @@
 
 Team cultures spread across a grid, self-replicate, form lines, and crack each other with bombs while shuttling nutrients through wall “vessels.” Two teams (blue/green) can be seeded; each tick runs deterministic rules, while nutrients flow on a faster timeline.
 
+![A blue culture that has spread from a six-cell seed to fill most of a 24×24 grid](docs/replication.jpg)
+
+*Seeded with six cells, about fifty ticks in. Two timelines run at once — the
+team rules tick at the speed slider, nutrients flow faster — and the rules are
+deterministic, so the same seed and the same tick count give the same board.*
+
 ## How to run
 
 - `npm install`
